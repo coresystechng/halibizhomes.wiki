@@ -16,6 +16,7 @@
 - **jQuery 3.6**: DOM manipulation
 - **AOS.js**: Scroll animations
 - **Google Fonts**: [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk?query=Grotesk)
+- **Icon Pack**: [Huge Icons](https://hugeicons.com)
 
 ### Backend Technologies
 - **PHP 7.4+**: Server-side logic
