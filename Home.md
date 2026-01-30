@@ -15,7 +15,7 @@
 - **JavaScript (ES6+)**: Interactive elements
 - **jQuery 3.6**: DOM manipulation
 - **AOS.js**: Scroll animations
-- **Google Fonts**: Typography
+- **Google Fonts**: [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk?query=Grotesk)
 
 ### Backend Technologies
 - **PHP 7.4+**: Server-side logic
