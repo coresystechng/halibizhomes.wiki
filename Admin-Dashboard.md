@@ -1,7 +1,3 @@
----
-
-## Admin Panel Features
-
 ### Dashboard
 - Website statistics overview
 - Recent contact messages
@@ -40,5 +36,3 @@
 - Edit contact details
 - SEO settings
 - Analytics integration
-
----
